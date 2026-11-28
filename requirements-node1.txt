@@ -1,0 +1,8 @@
+# Noeud 1 : passerelle (application Streamlit, dashboard, orchestration)
+fastapi
+uvicorn
+python-multipart
+requests
+psutil
+pandas
+streamlit

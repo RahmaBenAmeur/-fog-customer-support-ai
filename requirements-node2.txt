@@ -1,0 +1,15 @@
+# Noeud 2 : parole et analyse (Whisper, intention, sentiment, base de donnees)
+fastapi
+uvicorn
+python-multipart
+requests
+psutil
+faster-whisper
+transformers
+joblib
+# version avec laquelle le classifieur d'intention a ete sauvegarde
+scikit-learn==1.6.1
+# sous Windows, la version PyPI par defaut est deja la version CPU
+torch
+# modele de secours (generation locale en cas de panne du noeud 3)
+ollama

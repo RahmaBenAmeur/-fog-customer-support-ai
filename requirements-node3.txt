@@ -1,0 +1,8 @@
+# Noeud 3 : LLM (Ollama) et Whisper de secours
+fastapi
+uvicorn
+python-multipart
+requests
+psutil
+ollama
+faster-whisper
